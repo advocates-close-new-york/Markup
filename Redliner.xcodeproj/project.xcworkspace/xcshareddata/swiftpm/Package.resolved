@@ -1,0 +1,15 @@
+{
+  "originHash" : "135c813f195b359ea8aeba8db37513c795bdb2fcd6fd7ea6d117f9de116e2967",
+  "pins" : [
+    {
+      "identity" : "diffmatchpatch",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/javaad101/DiffMatchPatch",
+      "state" : {
+        "branch" : "master",
+        "revision" : "d6a15076e2de59cd8fd6aba9f7b852aee6b6c414"
+      }
+    }
+  ],
+  "version" : 3
+}
